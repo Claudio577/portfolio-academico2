@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Claudio Portfólio · IA e Blockchain</title>
+  <link rel="stylesheet" href="style.css?v=2025-10-12" />
+</head>
+
+<body>
+<!-- ===== Cabeçalho ===== -->
+<header>
+  <h1>🌌 Yoshida Portfólio</h1>
+  <p>Projetos com IA, Blockchain e Data Science</p>
+</header>
+
+<!-- 🔹 SEÇÃO DE INTRODUÇÃO SOBRE IA -->
+<section class="intro">
+  <p>
+    💼 Este portfólio reúne projetos que aplicam diferentes abordagens de <strong>Inteligência Artificial</strong> —
+    desde <strong>Machine Learning supervisionado</strong> (como <em>AnimalIA</em> e <em>EduFin AI Cloud</em>),
+    até <strong>aprendizado não supervisionado</strong> (<em>SmartFin AI Blockchain</em>) e
+    <strong>IA simbólica baseada em regras heurísticas</strong> (<em>AI MarketPulse</em>).
+  </p>
+
+  <p>
+    Utilizo <strong>Python</strong>, <strong>Streamlit</strong>, <strong>TensorFlow</strong>,
+    <strong>Scikit-Learn</strong> e <strong>Firebase</strong> em soluções que unem
+    <strong>IA, Blockchain e Data Science</strong> de forma prática e educativa.
+  </p>
+
+  <p>
+    📲 O <em>EduFin AI Cloud</em> também evoluiu para o <strong>EduFin AI App (Android)</strong>,
+    desenvolvido no <strong>Android Studio</strong> com <strong>Kotlin</strong> e
+    <strong>TensorFlow Lite</strong>, levando a inteligência financeira para dispositivos móveis
+    com integração total ao <strong>Firebase</strong>.
+  </p>
+</section>
+
+
+
+<!-- ===== Grade de Projetos ===== -->
+<main>
+  <section class="grid">
+
+      <!-- Projeto 1 -->
+      <div class="card">
+        <h2>💹 AI MarketPulse</h2>
+        <p>Previsão de risco e sinais automáticos do mercado em tempo real.</p>
+        <div class="actions">
+          <a href="https://btcsinalizadorauto-f4eleggyphbfgabcrunfky.streamlit.app/" target="_blank" class="btn-azul">Abrir Projeto</a>
+          <button class="btn-como-usar" onclick="abrirSidebar(`
+            <h2>💡 Como Usar – AI MarketPulse</h2>
+            <p>O <strong>BTC Sinalizador Auto</strong> analisa o mercado de Bitcoin em tempo real usando dados da API <strong>CryptoPanic</strong>.</p>
+            <p>Basta inserir a chave gratuita abaixo no campo <strong>API Key</strong> do app:</p>
+            <code>48848ce468bc3871f63aeb8787ccd5905b2a90f3</code>
+            <p>Essa chave é pública e possui <strong>limitações diárias de uso</strong>, ideal para testes e estudos.</p>
+            <a href='https://btcsinalizadorauto-f4eleggyphbfgabcrunfky.streamlit.app/' target='_blank' class='btn-azul'>🔗 Abrir Aplicação</a>
+          `)">💡 Como Usar</button>
+          <button class="btn-tecnologias" onclick="abrirSidebar(`
+            <h2>⚙️ Tecnologias – AI MarketPulse</h2>
+            <p>Projeto desenvolvido em <strong>Python</strong> com o framework <strong>Streamlit</strong>, integrando análise de dados, APIs externas e lógica de IA para avaliação do risco de mercado do Bitcoin em tempo real.</p>
+            <ul>
+              <li>🧠 <strong>IA & Machine Learning:</strong> análise de sentimentos heurística — utiliza palavras-chave positivas e negativas em notícias do <strong>CryptoPanic</strong> para estimar o humor do mercado.</li>
+              <li>📊 <strong>Classificação de Risco:</strong> combinação estatística entre sentimento médio, volatilidade e volume de notícias para gerar níveis de risco (🔴🟡🟢).</li>
+              <li>📡 <strong>APIs Externas:</strong> CryptoPanic e CoinGecko para dados de mercado e notícias.</li>
+              <li>💾 <strong>Pandas e NumPy</strong> — tratamento e cálculo de métricas.</li>
+              <li>🖼️ <strong>Pillow (PIL)</strong> — exibição dinâmica de ícones.</li>
+              <li>📈 <strong>Matplotlib</strong> — geração de gráficos históricos.</li>
+              <li>🔁 <strong>streamlit-autorefresh</strong> — atualização automática a cada 60 segundos.</li>
+            </ul>
+            <p>🚀 Um painel interativo, rápido e educativo — ideal para demonstrações de IA aplicada ao mercado financeiro.</p>
+          `)">⚙️ Tecnologias</button>
+        </div>
+      </div>
+
+      <!-- Projeto 2 -->
+      <div class="card">
+        <h2>🐶 AnimalIA</h2>
+        <p>Modelo de IA que prevê gravidade de casos veterinários com base em anamnese.</p>
+        <div class="actions">
+          <a href="https://clinicavetfinal-halh3ucyh4gxjwrkgcxryc.streamlit.app/" target="_blank" class="btn-azul">Abrir Projeto</a>
+          <button class="btn-como-usar" onclick="abrirSidebar(`
+            <h2>💡 Como Usar – AnimalIA</h2>
+            <p>O <strong>AnimalIA</strong> é um sistema inteligente que avalia anamneses veterinárias e prevê a gravidade do caso, auxiliando o profissional na triagem clínica.</p>
+            <p>Para utilizar:</p>
+            <ul>
+              <li>✍️ Insira uma anamnese real ou resumida (idade, sintomas, temperatura etc.).</li>
+              <li>🔍 Clique em <strong>Analisar</strong> para o sistema processar o texto.</li>
+              <li>📊 O modelo exibirá previsões como:</li>
+              <ul>
+                <li>🏥 Necessidade de internação</li>
+                <li>☠️ Probabilidade de eutanásia</li>
+                <li>📅 Estimativa de dias internado</li>
+                <li>💊 Possibilidade de alta</li>
+              </ul>
+            </ul>
+            <h3 style='margin-top:20px;'>📋 Exemplos de Anamnese para Teste</h3>
+            <div style='background:#1e293b; padding:12px 14px; border-left:4px solid #38bdf8; border-radius:6px; margin-top:10px; text-align:left;'>
+              <p><strong>1️⃣ Caso leve – gastroenterite:</strong><br>
+              Cachorro macho, 3 anos, 10 kg. Está com diarreia leve há dois dias, mas ainda come e bebe água normalmente.</p>
+              <p><strong>2️⃣ Caso moderado – parvovirose:</strong><br>
+              Filhote macho de 4 meses, 6 kg, com vômitos e diarreia com sangue há dois dias. Não come, está fraco e desidratado.</p>
+              <p><strong>3️⃣ Caso grave – insuficiência renal:</strong><br>
+              Cão idoso, 12 anos, 18 kg. Apático, sem apetite, não urina há 24h, hálito amoniacal, mucosas pálidas.</p>
+            </div>
+            <p style='margin-top:15px;'>Esses exemplos cobrem diferentes níveis de gravidade e ajudam a visualizar o funcionamento da IA. 🧠🐾</p>
+            <a href='https://clinicavetfinal-halh3ucyh4gxjwrkgcxryc.streamlit.app/' target='_blank' class='btn-azul'>🔗 Abrir Aplicação</a>
+          `)">💡 Como Usar</button>
+
+          <button class="btn-tecnologias" onclick="abrirSidebar(`
+            <h2>⚙️ Tecnologias – AnimalIA</h2>
+            <p>O <strong>AnimalIA</strong> combina técnicas de <strong>Machine Learning</strong> e <strong>Processamento de Linguagem Natural</strong> (NLP) para interpretar texto clínico e prever gravidade de casos.</p>
+            <ul style='text-align:left; line-height:1.6; padding-left:18px;'>
+              <li>🐍 <strong>Python</strong></li>
+              <li>📊 <strong>Pandas e NumPy</strong></li>
+              <li>🧠 <strong>Scikit-learn</strong> — modelo Random Forest</li>
+              <li>🧩 <strong>Streamlit</strong> — interface web interativa</li>
+              <li>🔡 <strong>Regex</strong> e <strong>Unicodedata</strong> — limpeza de texto</li>
+            </ul>
+            <p>Ferramenta educativa e acessível que demonstra o uso de IA na análise veterinária. 🐕‍🦺</p>
+          `)">⚙️ Tecnologias</button>
+        </div>
+      </div>
+
+      <!-- Projeto 3 -->
+      <div class="card">
+        <h2>🎬 Ghibli Streamlit Clean</h2>
+        <p>Catálogo de filmes do Studio Ghibli com busca e visualização via API.</p>
+        <div class="actions">
+          <a href="https://ghibli-app-clean-49wxwh7t5ng2ugyawec5ur.streamlit.app/" target="_blank" class="btn-azul">Abrir Projeto</a>
+          <button class="btn-como-usar" onclick="abrirSidebar(`
+            <h2>💡 Como Usar – Ghibli Streamlit Clean</h2>
+            <p>App interativo que consome a <strong>API pública do Studio Ghibli</strong> e exibe filmes, personagens e locais icônicos.</p>
+            <ul>
+              <li>🎞️ Escolha a categoria (Films, People, Species, Locations, Vehicles)</li>
+              <li>🔍 Use a busca para encontrar um nome</li>
+              <li>📋 Veja os detalhes em formato JSON</li>
+            </ul>
+            <p>🌸 Uma forma divertida de aprender consumo de APIs REST com Python.</p>
+            <a href='https://ghibli-app-clean-49wxwh7t5ng2ugyawec5ur.streamlit.app/' target='_blank' class='btn-azul'>🔗 Abrir Aplicação</a>
+          `)">💡 Como Usar</button>
+          <button class="btn-tecnologias" onclick="abrirSidebar(`
+            <h2>⚙️ Tecnologias – Ghibli Streamlit Clean</h2>
+            <ul>
+              <li>🐍 <strong>Python</strong></li>
+              <li>🧩 <strong>Streamlit</strong></li>
+              <li>🌐 <strong>Requests</strong> — integração com API REST</li>
+            </ul>
+            <p>App leve, didático e visual para estudo de APIs. 🎥</p>
+          `)">⚙️ Tecnologias</button>
+        </div>
+      </div>
+
+      <!-- Projeto 4 -->
+      <div class="card">
+        <h2>💰 SmartFin AI Blockchain</h2>
+        <p>Simulador antifraude com IA e Blockchain para análise de transações financeiras.</p>
+        <div class="actions">
+          <a href="https://smartfin-ai-blockchain-scgxhy39vkbvgguhh5cqlr.streamlit.app/" target="_blank" class="btn-azul">Abrir Projeto</a>
+          <button class="btn-como-usar" onclick="abrirComoUsarSmartFin()">💡 Como Usar</button>
+          <button class="btn-tecnologias" onclick="abrirTecnologiasSmartFin()">⚙️ Tecnologias</button>
+        </div>
+      </div>
+
+      <!-- Projeto 5 -->
+      <div class="card">
+        <h2>💡 EduFin AI Cloud</h2>
+        <p>Aplicativo de inteligência financeira com IA — análise e previsão da saúde financeira pessoal.</p>
+        <div class="actions">
+          <a href="https://edufin-cloud-v2-kzfj7wlptvvrnqoxcwmmrt.streamlit.app/" target="_blank" class="btn-azul">Abrir Projeto</a>
+
+          <button class="btn-como-usar" onclick="abrirSidebar(`
+            <h2>💡 Como Usar – EduFin AI Cloud</h2>
+            <p>O <strong>EduFin AI Cloud</strong> avalia sua <strong>saúde financeira</strong> com base em seus dados de renda, gastos, dívidas, poupança e investimentos.</p>
+            <ol>
+              <li>🧾 Crie uma conta com e-mail e senha, ou use o acesso de teste abaixo.</li>
+              <li>💰 Insira suas informações financeiras iniciais.</li>
+              <li>🤖 A IA calcula automaticamente o nível de saúde financeira:</li>
+              <ul>
+                <li>🔴 Baixa</li>
+                <li>🟡 Média</li>
+                <li>🟢 Alta</li>
+              </ul>
+              <li>📊 Você pode atualizar os valores e visualizar a nova classificação em tempo real.</li>
+            </ol>
+
+            <h3 style='margin-top:20px;'>🔐 Acesso de Teste</h3>
+            <div style='background:#1e293b; padding:14px; border-radius:8px; border-left:4px solid #38bdf8; color:#f1f5f9; margin-top:10px; text-align:left;'>
+              <p><strong>E-mail:</strong> claudio.y@hotmail.com</p>
+              <p><strong>Senha:</strong> 123456</p>
+            </div>
+
+            <p style='margin-top:15px;'>Use essas credenciais para testar o sistema sem necessidade de cadastro.</p>
+            <a href='https://edufin-cloud-v2-kzfj7wlptvvrnqoxcwmmrt.streamlit.app/' target='_blank' class='btn-azul'>🔗 Acessar Aplicação</a>
+          `)">💡 Como Usar</button>
+
+          <button class="btn-tecnologias" onclick="abrirSidebar(`
+            <h2>⚙️ Tecnologias – EduFin AI Cloud</h2>
+            <ul>
+              <li>🧠 TensorFlow / Keras — rede neural financeira</li>
+              <li>📊 Scikit-Learn — pré-processamento</li>
+              <li>💾 Firebase Firestore — armazenamento</li>
+              <li>🔐 Firebase Authentication — login seguro</li>
+              <li>🌐 Streamlit Cloud — hospedagem</li>
+              <li>📈 Pandas / NumPy — manipulação de dados</li>
+            </ul>
+            <p>🚀 Demonstra IA aplicada à <strong>educação financeira pessoal</strong>.</p>
+          `)">⚙️ Tecnologias</button>
+        </div>
+      </div>
+<!-- Projeto 6 -->
+<div class="card">
+  <h2>📱 EduFin AI (App Android)</h2>
+  <p>Versão mobile nativa do EduFin AI — aplicativo Android com IA para previsão de saúde financeira, integrado ao Firebase.</p>
+
+<a href="https://drive.usercontent.google.com/download?id=1enNkTOhIDOPF7Hq1k_oREduiHwn_qsQi&export=download"
+   class="btn-azul"
+   download>
+   ⬇️ Baixar APK
+</a>
+
+
+
+  <button class="btn-como-usar" onclick="abrirSidebar(`
+  <h2>💡 Como Usar – EduFin AI (App Android)</h2>
+  <p>O aplicativo <strong>EduFin AI</strong> permite login via Firebase e análise de saúde financeira diretamente no celular.</p>
+  <ol>
+    <li>📲 Faça login com seu e-mail (ou crie uma conta).</li>
+    <li>💰 Insira seus dados financeiros (renda, gastos, dívidas, etc.).</li>
+    <li>🧠 A IA local faz a previsão de saúde financeira usando TensorFlow Lite.</li>
+    <li>☁️ Todos os dados são salvos no Firebase Cloud.</li>
+  </ol>
+
+  <h3 style='margin-top:20px;'>🔐 Acesso de Teste</h3>
+  <div style='background:#1e293b; padding:14px; border-radius:8px; border-left:4px solid #38bdf8; color:#f1f5f9; margin-top:10px; text-align:left;'>
+    <p><strong>E-mail:</strong> claudio.y@hotmail.com</p>
+    <p><strong>Senha:</strong> 123456</p>
+  </div>
+
+  <p style='margin-top:15px;'>Ideal para demonstração de integração entre <strong>IA local + Firebase + Android Studio</strong>.</p>
+`)">💡 Como Usar</button>
+
+  <button class="btn-tecnologias" onclick="abrirSidebar(`
+    <h2>⚙️ Tecnologias – EduFin AI (App Android)</h2>
+    <ul>
+      <li>📱 <strong>Android Studio (Kotlin)</strong> — desenvolvimento nativo</li>
+      <li>🧠 <strong>TensorFlow Lite</strong> — inferência de IA local</li>
+      <li>💾 <strong>Firebase Firestore</strong> — armazenamento em nuvem</li>
+      <li>🔐 <strong>Firebase Auth</strong> — login seguro</li>
+      <li>🌐 <strong>Modelo compatível com Streamlit Web App</strong></li>
+    </ul>
+  `)">⚙️ Tecnologias</button>
+</div>
+
+    </section>
+  </main>
+
+  <!-- ===== Rodapé ===== -->
+  <footer class="footer">
+    <p>2025 Claudio Hideki Yoshida | IA • Blockchain • Data Science</p>
+    <div class="contact-info">
+      <p>📧 <strong>claudio.y@hotmail.com</strong></p>
+      <p>💬 <strong>(11) 98636-4794</strong></p>
+      <p>💼 <a href="https://www.linkedin.com/in/claudio-yoshida-726510359/" target="_blank">linkedin.com/in/claudio-yoshida-726510359</a></p>
+    </div>
+  </footer>
+
+  <!-- ===== Overlay e Sidebar ===== -->
+  <div id="overlay" class="overlay" onclick="fecharSidebar()"></div>
+  <div id="sidebar" class="sidebar">
+    <button class="fechar-sidebar" onclick="fecharSidebar()">×</button>
+    <div id="sidebar-content"></div>
+  </div>
+
+  <!-- ===== JS ===== -->
+  <script>
+    function abrirSidebar(conteudo) {
+      const sidebar = document.getElementById("sidebar");
+      const content = document.getElementById("sidebar-content");
+      const overlay = document.getElementById("overlay");
+      content.innerHTML = conteudo;
+      sidebar.classList.add("aberta");
+      overlay.classList.add("visivel");
+      document.body.style.overflow = "hidden";
+    }
+
+    function fecharSidebar() {
+      const sidebar = document.getElementById("sidebar");
+      const overlay = document.getElementById("overlay");
+      sidebar.classList.remove("aberta");
+      overlay.classList.remove("visivel");
+      document.body.style.overflow = "auto";
+    }
+
+    // ===== SmartFin conteúdo JS =====
+    function abrirComoUsarSmartFin() {
+      abrirSidebar(`
+        <h2>💡 Como Usar – SmartFin AI Blockchain</h2>
+        <p>O <strong>SmartFin AI Blockchain</strong> é uma simulação antifraude que combina IA e Blockchain para análise de transações.</p>
+        <ul>
+          <li>🌐 Testa conectividade com backend Render</li>
+          <li>📋 Mostra transações suspeitas</li>
+          <li>💬 Chatbot explica classificações</li>
+          <li>📈 Calcula pontuação de risco</li>
+          <li>🔗 Simula Blockchain com SHA-256</li>
+        </ul>
+        <p>🚀 Demonstra integração de IA + Blockchain. 🧠💳</p>
+        <a href='https://smartfin-ai-blockchain-scgxhy39vkbvgguhh5cqlr.streamlit.app/' target='_blank' class='btn-azul'>🔗 Abrir Aplicação</a>
+      `);
+    }
+
+    function abrirTecnologiasSmartFin() {
+      abrirSidebar(`
+        <h2>⚙️ Tecnologias – SmartFin AI Blockchain</h2>
+        <ul>
+          <li>🐍 Python</li>
+          <li>🧩 Streamlit</li>
+          <li>⚡ FastAPI — backend no Render</li>
+          <li>📊 Pandas</li>
+          <li>🧠 Scikit-learn + PyOD — anomalias</li>
+          <li>🔒 Hashlib — assinaturas SHA-256</li>
+          <li>💾 Ledger CSV — armazenamento</li>
+        </ul>
+        <p>Arquitetura educacional unindo IA, backend e blockchain simulada. 💹🔗</p>
+      `);
+    }
+  </script>
+</body>
+</html>
